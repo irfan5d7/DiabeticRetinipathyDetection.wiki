@@ -1,6 +1,7 @@
 <h1>Welcome to the DiabeticRetinipathyDetection</h1>
 <h3><b>Project Team Name:</b> FORMULA AI</h3>
-<h3><b>Group Members:</b>  Irfan Ahmed Mohammad (11515061), Rama Srujana Mamidi (11551417), Anitha Shivaramaiah (11537410).</h3>
+<h3><b>Group Members:</b> </h3>
+<p> Irfan Ahmed Mohammad (11515061), Rama Srujana Mamidi (11551417), Anitha Shivaramaiah (11537410).</p>
 <h3>MOTIVATION</h3><p>Diabetic retinopathy (DR), commonly known as diabetic eye disease (DED), is a medical condition caused by diabetes mellitus that causes damage to the retina. In developed countries, it is the major cause of blindness.<br/>
 DR detection is process which consumes lot of time and is a process which is done manually necessitates the examination and evaluation of digital colour fondus pictures of the retina by a skilled professional. This process takes one or two days to be completed. Classification of the Image, Recognition of the pattern, and machine learning can all be used to automate the DR screening.</p>
 <h3>SIGNIFICANCE</h3><p>The relevance of this study in this project is that it minimizes the time it takes for human readers to read colour fundus pictures of the retina and submit their opinions by automating the procedure.<br/>
